@@ -1,3 +1,3 @@
-Welcome to the BabelComic-II wiki!
+* [Introducción](Introducción)
 
 
