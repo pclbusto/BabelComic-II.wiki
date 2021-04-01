@@ -1,3 +1,3 @@
 * [Introducción](Introducción)
-* [Configuración general](Configuración general)
+* [Configuración](Configuración)
 * Escaneo de carpetas
