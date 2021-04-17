@@ -1,1 +1,0 @@
-Comicbooks Manager
