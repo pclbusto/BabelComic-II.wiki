@@ -1,1 +1,11 @@
-Comicbooks Manager
+Entidad que administra: Comicbook
+
+Constructores
+
+* [Comicbooks(lista_comics_id = None)](a_b)
+
+Métodos
+
+## Detalles
+
+# A B
