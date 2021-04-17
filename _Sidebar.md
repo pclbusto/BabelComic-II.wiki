@@ -4,6 +4,6 @@
 >* Escaneo de carpetas
 * Documentacion tecnica funcional
 > * [Managers](Managers)
->> * Comicbooks
+>> * [Comicbooks](Comicbooks_Manager)
 
 
