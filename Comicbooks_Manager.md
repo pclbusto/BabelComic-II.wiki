@@ -2,32 +2,10 @@ Entidad que administra: Comicbook
 
 Constructores
 
-* [Comicbooks(lista_comics_id = None)](#a_b)
+* [Comicbooks(lista_comics_id = None)](Comicbooks(lista_comics_id = None)
 
 Métodos
 
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-## Detalles
-# A B
+## Detalle
+
+# Comicbooks(lista_comics_id = None)
