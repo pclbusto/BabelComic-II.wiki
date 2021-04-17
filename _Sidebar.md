@@ -1,3 +1,9 @@
-* [Introducción](Introducción)
-* [Configuración](Configuración)
-* Escaneo de carpetas
+* Manual
+>* [Introducción](Introducción)
+>* [Configuración](Configuración)
+>* Escaneo de carpetas
+* Documentacion tecnica funcional
+> * Managers
+>> * Comicbooks
+
+
