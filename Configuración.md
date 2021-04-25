@@ -1,4 +1,4 @@
- [[_TOC_]] 
+[[_TOC_]]
 En esta ventana se configuran opciones que van a afectar el funcionamiento de Babelcomics.
 
 # directorios
