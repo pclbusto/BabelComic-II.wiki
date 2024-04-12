@@ -1,0 +1,1 @@
+[Especificación Técnica de Configuración](https://github.com/pclbusto/BabelComic-II/wiki/Especificaci%C3%B3n-T%C3%A9cnica-de-Configuraci%C3%B3n)
