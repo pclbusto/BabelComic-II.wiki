@@ -1,0 +1,1 @@
+# Especificación Técnica de Configuración
