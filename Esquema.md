@@ -1,3 +1,40 @@
+# Esquemas de tablas
+
+## Esquema de configuración
+
+```mermaid
+  erDiagram
+setup_directorios{
+	string pathDirectorio	PK
+}
+
+setup_tipos_archivo {
+	string tipoArchivo PK
+}
+
+setup_vineKeys{
+	string key PK
+}
+
+setup_vineKeys_status{
+	string key PK,FK
+	string recursoId PK
+	integer cantidadConsultas
+	integer fechaHoraInicioConsulta
+}
+
+setups {
+	integer setupkey PK
+	string directorioBase	
+	integer cantidadComicsPorPagina	
+	string ultimoVolumeIdUtilizado	
+	integer anchoArbol	
+	string expresionRegularNumero	
+	integer anchoThumnail	
+}
+```
+Para ver en mas detalle las tablas especificación técnica de configuración
+
 ```mermaid
   erDiagram
       volumens }o--|| publishers : "es editado por"
@@ -84,5 +121,5 @@ comicbooks_detail {
 	string nombre_pagina
 }
 
-
 ```
+
